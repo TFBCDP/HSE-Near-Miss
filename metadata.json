@@ -1,0 +1,6 @@
+{
+  "name": "Trans Fast Safety & HSE",
+  "description": "Worker safety reporting, hazard assessment, near-miss logging, and HSE grievance portal for Trans Fast Contracting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
